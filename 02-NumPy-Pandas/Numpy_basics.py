@@ -1,4 +1,9 @@
+
+# ====================
+# - NUMPY BASICS
+# ====================
 import numpy as np
+
 my_list = [1,2,3,4,5,6]
 numbers = np.array([1,2,4,5,6])
 print(numbers *2)
@@ -16,7 +21,7 @@ b = np.array([
     [[4,5,6],[7,8,9]]
 ])
 print(b)
-import numpy as np
+
 a = np.array([
     [1,2,3,4],
     [5,6,7,8]
@@ -46,7 +51,7 @@ grades = np.array([10,20,30,40,50,60,70,0,4])
 passed = grades[grades >= 50]
 print(passed)
 
-import numpy as np
+
 grades = np.array([
     [85, 90, 78],
     [60, 75, 80],
@@ -72,5 +77,44 @@ flat_grades = grades.reshape(2, 6)
 print("Reshaped grades:")
 
 print(flat_grades)
+
+# ====================
+# VECTORS AND MATRICES
+# ====================
+
+a =np.array([1,2,3])
+b = np.array([4,5,6])
+print(a)
+print(b)
+print(a+b)
+print(a-b)
+print(a*b)
+print(np.dot(a,b))
+print(np.matmul(a,b))
+print(a + 10)
+print(np.sqrt(a))
+print(a @ b)
+
+# ====================
+# MATRIX OPERATIONS
+# ====================
+A = np.array([[1,2],[3,4]])
+B = np.array([[5,6],[7,8]])
+print(A + B)
+print(A - B)
+print(A * B)
+print(A @ B)
+print(np.matmul(A,B))
+
+a = np.array([[1,2,3],
+              [4,5,6],
+              ])
+b = np.array([[1,2,3],
+              ])
+print(a.shape)
+print(b.shape)
+print(a + b)
+print(np.sum(a, axis=0))
+print(np.sum(b, axis=1))
 
 
